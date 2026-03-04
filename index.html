@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Suthra Punjab Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+  <div class="logo">
+    <img src="images/logo.png" alt="Suthra Punjab Logo">
+  </div>
+  <h1 style="color: white; letter-spacing: 10px; margin-left: 600px;">Suthra Punjab Authority</h1>
+</header>
+
+  <!-- CEO MESSAGE -->
+  <section class="ceo-message">
+    <div class="gallery-grid">
+      <img src="images/ceo.jpg" alt="ceo">
+    </div>
+    <h2>Message from CEO</h2>
+    <p>"The "Suthra Punjab" (Clean Punjab) program, launched by Chief Minister Maryam Nawaz, is a comprehensive, province-wide initiative aiming for "zero visible waste" through modern, digital, and efficient sanitation management. It focuses on daily, door-to-door waste collection, street sweeping, and converting waste into economic resources via recycling and composting"</p>
+  </section>
+
+  <!-- PHOTO GALLERY -->
+  <section class="gallery">
+    <h2>Our Team in Action</h2>
+    <div class="gallery-grid">
+      <img src="images/worker1.jpg" alt="Worker 1">
+      <img src="images/worker2.jpg" alt="Worker 2">
+      <img src="images/worker3.jpg" alt="Worker 3">
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section class="process">
+    <div>
+      <img src="images/recycling.png" alt="Recycling">
+      <h4>Waste Recycling Process</h4>
+    </div>
+    <div>
+      <img src="images/biogas.png" alt="Biogas">
+      <h4>Biogas Generation</h4>
+      
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects">
+  <h2>Micro Level Working for 
+Human Resource & Loader Rickshaw (LR)
+</h2>
+  <div class="project-cards">
+    <a href="#" class="tab-card active" data-target="hrPlan">HR Plan</a>
+    <a href="#" class="tab-card" data-target="lrPlan">LR Plan</a>
+  </div>
+  <!-- Images -->
+  <div class="tab-content">
+    <img id="hrPlan" src="images/HRplan.jpg" alt="HR Plan" class="tab-img active">
+    <img id="lrPlan" src="images/LR Plan.jpg" alt="LR Plan" class="tab-img">
+  </div>
+</section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <h2>Fleet Summary</h2>
+    <canvas id="fleetChart"></canvas>
+</section>
+<section class="stats">
+    <h2>Waste Collection</h2>
+    <canvas id="wasteChart"></canvas>
+  </section>
+
+<!-- Revenue -->
+  <section class="revenue">
+    <div>
+      <h2>Revenue Generation</h2>
+      <div class="revenueimg">
+        <img src="images/revenue generation.png" alt="Revenue">
+        </div>
+  </section>
+  <!-- Revenue -->
+  <section class="ramazan">
+    <div>
+      <h2>Ramazan</h2>
+      <div class="ramzanimg">
+        <img src="images/ramzan.jpg" alt="Revenue">
+        </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© by MIS Department 2026 Suthra Punjab | Contact: info@suthra.punjab.gov.pk</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+/* General Body */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #eaf6ea; /* very light greenish tint */
+  color: #003300; /* dark green text for authority */
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 10px;
+  background-color: #00703C; /* official Punjab green */
+  color: white;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  gap: 20px;
+}
+
+header .logo img {
+  height: 120px;
+  display: block;
+  border-radius: 10px;
+  border: 2px solid white;
+  background-color: white;
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin: 10px 0;
+  font-weight: 600;
+  color: #004d26;
+}
+
+h2, h3 {
+  background-color: transparent;
+  border-bottom: 2px solid #00703C;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Sections */
+.ceo-message, .gallery, .process, .projects, .stats, .revenue, .ramazan {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: white;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  max-width: 1200px;
+}
+
+.ceo-message p {
+    color: white;
+    background-color:green;
+    text-align: center;
+
+    line-height: 25px;
+    border-radius: 10px;
+    border: 2px solid green;
+    font-size: 18px;
+    padding: 10px;
+}
+/* Gallery Grid */
+.gallery-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.gallery-grid img {
+  width: 300px;
+  border-radius: 8px;
+  border: 2px solid #00703C;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Process Section */
+.process {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Project Cards */
+.project-cards a {
+  display: inline-block;
+  padding: 20px 25px;
+  margin: 15px;
+  border: 2px solid #00703C;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  background-color: #00703C; /* Punjab government green */
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.project-cards a:hover {
+  background-color: #009966; /* lighter green on hover */
+  transform: scale(1.03);
+  border-color: #009966;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Tab images for HR / LR Plan */
+.tab-content {
+  margin-top: 20px;
+  display: flex;           /* use flexbox */
+  justify-content: center; /* center horizontally */
+  align-items: center;     /* optional: center vertically if needed */
+  flex-direction: column;  /* stack images vertically if more than one */
+}
+
+.tab-img {
+  display: none;           /* hide all images by default */
+  max-width: 600px;        /* limit image size */
+  width: 100%;             /* responsive */
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.tab-img.active {
+  display: block;          /* show only active image */
+}/* Revenue / Waste Recycling Section */
+
+.revenueimg img {
+  width: 100%;         /* responsive width */
+  max-width: 1000px;    /* maximum width */
+  height: auto;        /* maintain aspect ratio */
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  object-fit: contain; /* ensure image scales without cropping */
+}
+
+.ramzanimg img {
+  width: 100%;         /* responsive width */
+  max-width: 1000px;    /* maximum width */
+  height: auto;        /* maintain aspect ratio */
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  object-fit: contain; /* ensure image scales without cropping */
+}
+
+
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #00703C;
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 -3px 6px rgba(0,0,0,0.1);
+}
